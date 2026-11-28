@@ -355,3 +355,14 @@ ul.key-highlights li::before {
   .kh-track ul.key-highlights[aria-hidden="true"] { display: none; }
 }
 
+/* linked (published) paper button */
+a.paper-btn {
+  cursor: pointer; border-style: solid; border-color: var(--accent);
+  color: var(--accent) !important; background: #fff;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+a.paper-btn svg { color: var(--accent); }
+a.paper-btn:hover {
+  text-decoration: none; background: var(--accent-light);
+  transform: translateY(-2px); box-shadow: 0 5px 14px rgba(62, 101, 138, 0.25);
+}
